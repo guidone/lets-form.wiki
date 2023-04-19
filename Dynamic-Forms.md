@@ -5,13 +5,13 @@ This can be done programmatically using [[LetsForm helpers|LetsForm-helpers]] or
 ```json
 {
   "version": 1,
-  "transformer": `
+  "transformer": "
     if (values.terms) {
       enable('really_accept_terms');
     } else {
       disable('really_accept_terms');
     }
-  `,
+  ",
   "fields": [
     {
       "name": "terms",
