@@ -4,25 +4,25 @@ This can be done programmatically using [[LetsForm helpers|LetsForm-helpers]] or
 
 ```json
 {
-  version: 1,
-  transformer: `
+  "version": 1,
+  "transformer": `
     if (values.terms) {
       enable('really_accept_terms');
     } else {
       disable('really_accept_terms');
     }
   `,
-  fields: [
+  "fields": [
     {
-      name: 'terms',
-      component: 'checkbox',
-      label: 'Accept terms and condition?'
+      "name": "terms",
+      "component": "checkbox",
+      "label": "Accept terms and condition?"
     },
     {
-      name: 'really_accept_terms',
-      component: 'checkbox',
-      label: 'Really accept terms and condition?'
-    },
+      "name": "really_accept_terms",
+      "component": "checkbox",
+      "label": "Really accept terms and condition?"
+    }
   ]
 }
 ```
