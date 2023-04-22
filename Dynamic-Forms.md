@@ -4,15 +4,15 @@ This can be done programmatically using [[LetsForm helpers|LetsForm-helpers]] or
 
 ```javascript
 const form = {
-  "version": 1,
-  "transformer": \
+  version: 1,
+  transformer: `
     if (values.terms) {
       enable('really_accept_terms');
     } else {
       disable('really_accept_terms');
     }
   `,
-  "fields": [
+  fields: [
     {
       "name": "terms",
       "component": "checkbox",
