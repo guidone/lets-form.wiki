@@ -2,16 +2,16 @@ Creating dynamic forms which changes and reacts to user input data (i.e., show o
 
 This can be done programmatically using [[LetsForm helpers|LetsForm-helpers]] or embedding small chunk of codes calla "transformers" in the JSON:
 
-```json
-{
+```javascript
+const form = {
   "version": 1,
-  "transformer": "
+  "transformer": \
     if (values.terms) {
       enable('really_accept_terms');
     } else {
       disable('really_accept_terms');
     }
-  ",
+  `,
   "fields": [
     {
       "name": "terms",
@@ -26,3 +26,8 @@ This can be done programmatically using [[LetsForm helpers|LetsForm-helpers]] or
   ]
 }
 ```
+
+## setValue
+tbd
+Modifiy a value of a field.
+Expection of validation fields
